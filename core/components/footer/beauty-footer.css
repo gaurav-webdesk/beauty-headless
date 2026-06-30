@@ -1,0 +1,134 @@
+/* ------------------------------------------------------------------
+   Beauty Footer — pixel-for-pixel match of https://beauty.workspacecms.ai/
+   Dark plum footer with a 1.8fr + 3×1fr column grid and a bottom bar.
+   ------------------------------------------------------------------ */
+
+.beauty-footer {
+  background: #1a0a0e;
+  color: rgba(252, 246, 240, 0.88);
+  padding: 4rem 1.5rem 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.beauty-footer__inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.8fr repeat(3, 1fr);
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.beauty-footer__brand {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: rgba(252, 246, 240, 0.88);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.beauty-footer__tagline {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: rgba(252, 246, 240, 0.52);
+  margin: 0 0 1.5rem;
+  max-width: 280px;
+}
+
+.beauty-footer__contact {
+  font-style: normal;
+}
+
+.beauty-footer__contact a {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #d4956a;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.beauty-footer__contact a:hover {
+  opacity: 0.8;
+}
+
+.beauty-footer__addr {
+  font-size: 0.82rem;
+  color: rgba(252, 246, 240, 0.52);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.beauty-footer__col-head {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #d4956a;
+  margin: 0 0 1rem;
+}
+
+.beauty-footer__links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.beauty-footer__links li {
+  margin-bottom: 0.55rem;
+}
+
+.beauty-footer__links a {
+  color: rgba(252, 246, 240, 0.52);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.15s;
+}
+
+.beauty-footer__links a:hover {
+  color: rgba(252, 246, 240, 0.88);
+}
+
+.beauty-footer__bottom {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 1.25rem 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  color: rgba(252, 246, 240, 0.52);
+}
+
+.beauty-footer__bottom a {
+  color: rgba(252, 246, 240, 0.52);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.beauty-footer__bottom a:hover {
+  color: rgba(252, 246, 240, 0.88);
+}
+
+@media (max-width: 768px) {
+  .beauty-footer__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .beauty-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .beauty-footer__inner {
+    grid-template-columns: 1fr;
+  }
+}

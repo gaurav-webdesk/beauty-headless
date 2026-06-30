@@ -1,0 +1,159 @@
+﻿@import '../_styles/beauty-tokens.css';
+@import '../pages/[slug]/cms-page.css';
+
+.beauty-blog-grid {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  background: #ffffff;
+  padding: 5rem 2.25rem 6rem;
+}
+
+.beauty-blog-grid__list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1320px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.beauty-blog-grid__empty {
+  max-width: 720px;
+  margin: 0 auto;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  color: var(--beauty-mute);
+  text-align: center;
+}
+
+.beauty-blog-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--beauty-cream);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.beauty-blog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.beauty-blog-card__img-wrap {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.beauty-blog-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.beauty-blog-card:hover .beauty-blog-card__img {
+  transform: scale(1.04);
+}
+
+.beauty-blog-card__img-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--beauty-cream-deep) 0%, var(--beauty-peach) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--beauty-rose-deep);
+}
+
+.beauty-blog-card__img-placeholder-icon {
+  width: 60%;
+  height: auto;
+  opacity: 0.6;
+}
+
+.beauty-blog-card__body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.6rem;
+}
+
+.beauty-blog-card__date {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--beauty-rose-deep);
+}
+
+.beauty-blog-card__title {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: clamp(1.15rem, 1.6vw, 1.45rem);
+  line-height: 1.2;
+  letter-spacing: -0.014em;
+  color: var(--beauty-ink);
+  margin: 0;
+}
+
+.beauty-blog-card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.beauty-blog-card__title a:hover {
+  color: var(--beauty-rose-deep);
+}
+
+.beauty-blog-card__excerpt {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--beauty-ink-soft);
+  margin: 0;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.beauty-blog-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--beauty-rose-deep);
+  text-decoration: none;
+}
+
+.beauty-blog-card__cta:hover {
+  color: var(--beauty-ink);
+}
+
+@media (max-width: 1024px) {
+  .beauty-blog-grid__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .beauty-blog-grid {
+    padding: 3rem 1.25rem 4rem;
+  }
+
+  .beauty-blog-grid__list {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}

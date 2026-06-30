@@ -1,0 +1,31 @@
+/* ------------------------------------------------------------------
+   Vellum Beauty Co. — shared design tokens & fonts.
+   Imported by every Vellum surface (homepage, CMS pages) so the
+   palette, type, and full-bleed behaviour stay identical.
+   ------------------------------------------------------------------ */
+
+/* Fonts (Fraunces + Inter) are loaded via a <link> in app/[locale]/layout.tsx.
+   A CSS @import url() here is stripped by the bundler and never reaches the
+   browser, so it must NOT be relied on. */
+
+/* Prevent horizontal scroll from 100vw full-bleed elements */
+html,
+body {
+  overflow-x: hidden;
+}
+
+:root {
+  --beauty-ink: #2e1f1a; /* warm taupe-ink primary */
+  --beauty-ink-soft: #5c4a42;
+  --beauty-rose: #c9967a; /* rose gold accent */
+  --beauty-rose-deep: #a67455;
+  --beauty-cream: #fbf6ee; /* surface cream */
+  --beauty-cream-deep: #f4ecdf;
+  --beauty-peach: #f4d9c4; /* soft peach highlight */
+  --beauty-peach-soft: #fae9d9;
+  --beauty-line: rgba(46, 31, 26, 0.1);
+  --beauty-line-soft: rgba(46, 31, 26, 0.06);
+  --beauty-mute: rgba(46, 31, 26, 0.62);
+  --beauty-shadow: 0 24px 60px -32px rgba(46, 31, 26, 0.28);
+  --beauty-shadow-soft: 0 14px 40px -22px rgba(46, 31, 26, 0.18);
+}
